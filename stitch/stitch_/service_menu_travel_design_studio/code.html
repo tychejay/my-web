@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Service Menu - Gureum-han-jang</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#3c6281",
+                        "primary-fixed": "#cce5ff",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1c1b19",
+                        "secondary-container": "#d9e4ec",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1c1b19",
+                        "surface-dim": "#ddd9d6",
+                        "inverse-surface": "#32302e",
+                        "paper-white": "#FBFAF7",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#757571",
+                        "on-surface-variant": "#42474d",
+                        "surface-container": "#f2ede9",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "outline-variant": "#c2c7ce",
+                        "tertiary-fixed-dim": "#c8c6c2",
+                        "tertiary": "#5c5c58",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#a5cbee",
+                        "on-secondary-container": "#5b666d",
+                        "outline": "#72787e",
+                        "secondary": "#556067",
+                        "background": "#fdf8f5",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#1b1c19",
+                        "surface-variant": "#e6e2de",
+                        "surface": "#fdf8f5",
+                        "on-tertiary-container": "#fefcf7",
+                        "surface-container-high": "#ece7e4",
+                        "inverse-on-surface": "#f4f0ec",
+                        "surface-bright": "#fdf8f5",
+                        "wall-grey": "#F3F1EC",
+                        "secondary-fixed-dim": "#bdc8d0",
+                        "on-primary-fixed-variant": "#234a68",
+                        "on-secondary-fixed-variant": "#3e484f",
+                        "surface-container-low": "#f7f3ef",
+                        "ink-black": "#1D1C1A",
+                        "on-primary-fixed": "#001d31",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#131d23",
+                        "secondary-fixed": "#d9e4ec",
+                        "surface-container-highest": "#e6e2de",
+                        "primary": "#3a5f7e",
+                        "primary-container": "#537898",
+                        "mist-blue": "#DCE7EF",
+                        "sky-blue": "#6E93B4",
+                        "primary-fixed-dim": "#a5cbee",
+                        "tertiary-fixed": "#e4e2dd",
+                        "on-primary-container": "#fdfcff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-sm": "16px",
+                        "stack-md": "32px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "container-max": "1140px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "quote": ["\"Source Serif 4\""],
+                        "body-md": ["\"Source Serif 4\""],
+                        "headline-md": ["Montserrat"],
+                        "body-lg": ["\"Source Serif 4\""],
+                        "label-caps": ["Montserrat"],
+                        "headline-xl-mobile": ["Montserrat"],
+                        "headline-xl": ["Montserrat"],
+                        "body-sm": ["\"Source Serif 4\""],
+                        "headline-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "quote": ["24px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-md": ["17px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-xl-mobile": ["36px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .letterpress-inner {
+            box-shadow: inset 0px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+        .letterpress-text {
+            text-shadow: 0px 1px 1px rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-paper-white text-ink-black font-body-md antialiased selection:bg-mist-blue selection:text-ink-black">
+<!-- TopNavBar -->
+<nav class="bg-paper-white/90 backdrop-blur-md dark:bg-ink-black/90 docked full-width top-0 sticky z-50 transition-all duration-300" id="global-nav">
+<div class="flex justify-between items-center w-full px-gutter py-4 max-w-container-max mx-auto border-b border-mist-blue/30 dark:border-outline-variant/20">
+<a class="font-headline-md text-headline-md text-ink-black dark:text-paper-white tracking-tight letterpress-text" href="#">
+                Gureum-han-jang
+            </a>
+<div class="hidden md:flex items-center gap-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-sky-blue transition-all duration-300" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-sky-blue border-b border-sky-blue pb-1 opacity-70 transition-opacity" href="#">Service Menu</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-sky-blue transition-all duration-300" href="#">Subscribe</a>
+</div>
+<a class="hidden md:inline-flex items-center justify-center font-label-caps text-label-caps text-paper-white bg-sky-blue px-6 py-3 rounded hover:bg-primary transition-colors" href="#">
+                Consultation
+            </a>
+<button class="md:hidden text-ink-black dark:text-paper-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Header Section -->
+<header class="w-full max-w-container-max mx-auto px-gutter pt-section-gap pb-stack-md text-center">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-ink-black mb-stack-sm">
+            The Atelier of Travel
+        </h1>
+<p class="font-quote text-quote text-secondary max-w-2xl mx-auto">
+            Curated journeys designed with the precision of an architect and the soul of a writer.
+        </p>
+</header>
+<!-- Editorial Stories Section -->
+<section class="w-full max-w-container-max mx-auto px-gutter py-section-gap">
+<div class="flex flex-col gap-section-gap">
+<!-- Story 1: Italy -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 order-2 md:order-1">
+<div class="aspect-[4/3] bg-wall-grey letterpress-inner overflow-hidden relative">
+<img alt="Italian Journey" class="object-cover w-full h-full mix-blend-multiply opacity-90 transition-transform duration-700 hover:scale-105" data-alt="A serene, editorial-style photograph of a quiet, sun-drenched cobblestone street in a historic Italian village. The scene is bathed in bright, soft white natural light, emphasizing the textures of the stone walls and a single blooming bougainvillea. The composition is minimalist and airy, evoking a sense of calm luxury and intentional travel, characteristic of a high-end travel magazine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVe6XVnAOQzvZ-uwzYsmdhY7viXUU60rH1TikMfrTrXybTG79FGg9cS2TSJRv3aero8TUhlnnRFfnoXCDYsdEizyhIUx-4VKCS4LYjdkYqEzuQUEONKzdD2M8ejKtlbbjMzTvCXy6ipZzh1U1V6EknLDHV4eIXH2nb60vRlUm35hmvmi2lf3FzVgI7IoAGoLlz-im4Cvezxf7WQ8YTaVjAYNhYj-lnBWk8Vwi3CoDOkHcBjHaTBb0"/>
+</div>
+</div>
+<div class="md:col-span-4 md:col-start-9 order-1 md:order-2 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-sky-blue mb-4">Chapter I</span>
+<h2 class="font-headline-lg text-headline-lg mb-stack-sm text-ink-black">
+                        The Tuscan Slow Down
+                    </h2>
+<p class="font-body-md text-body-md text-secondary mb-stack-md">
+                        Beyond the crowded piazzas lies an Italy reserved for the patient. A week spent in a restored 16th-century farmhouse, where the only itinerary is the rhythm of the sun and the local harvest.
+                    </p>
+<a class="inline-flex items-center font-label-caps text-label-caps text-ink-black hover:text-sky-blue transition-colors group" href="#">
+                        Explore the Itinerary
+                        <span class="material-symbols-outlined ml-2 transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Story 2: US West -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-4 order-1 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-sky-blue mb-4">Chapter II</span>
+<h2 class="font-headline-lg text-headline-lg mb-stack-sm text-ink-black">
+                        Canyons &amp; Canvas
+                    </h2>
+<p class="font-body-md text-body-md text-secondary mb-stack-md">
+                        The American Southwest is a study in scale. We design routes that prioritize vast silences and stark geologic beauty, navigating the high desert with intentional stops at architectural hideaways.
+                    </p>
+<a class="inline-flex items-center font-label-caps text-label-caps text-ink-black hover:text-sky-blue transition-colors group" href="#">
+                        Explore the Itinerary
+                        <span class="material-symbols-outlined ml-2 transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="md:col-span-7 md:col-start-6 order-2">
+<div class="aspect-[4/3] bg-wall-grey letterpress-inner overflow-hidden relative">
+<img alt="US West Journey" class="object-cover w-full h-full mix-blend-multiply opacity-90 transition-transform duration-700 hover:scale-105" data-alt="A striking, minimalist landscape photo of a vast canyon in the American Southwest. The composition features clean, stark geological lines against a bright, expansive pale sky. The lighting is crisp and natural, highlighting the muted red and ochre tones of the rock formations without heavy saturation. The overall aesthetic is clean, modern, and spacious, suggesting an isolated, luxurious retreat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ8WB7FUw5rFIVZ7rBKLRr6Iuyzd3NgXqY_-DkkkvVZ6RSyBSfI2n1y_-nG0V043m5ZMLoWmVAaBo7Gu2mhuBlWiWVeKkaMB-MDYeCkNSyjWlXHesl8iceNPdFx1FS9xPubimazzqZro4R_xe5C_aqKglb2MfoQGfscaUEprR-0sqAXB87xOa-EKSa347jzOq3FGMbGzsj65oH0QmImsXGVWI3p-oERY9LhdXghdg12vT1zd_F7zU"/>
+</div>
+</div>
+</article>
+<!-- Story 3: Maldives -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 order-2 md:order-1">
+<div class="aspect-[4/3] bg-wall-grey letterpress-inner overflow-hidden relative">
+<img alt="Maldives Journey" class="object-cover w-full h-full mix-blend-multiply opacity-90 transition-transform duration-700 hover:scale-105" data-alt="An ethereal, high-key photograph of a Maldivian overwater villa setting. The image is dominated by varying shades of pale, translucent turquoise water and bright, pristine white sand. The composition is highly minimalist, featuring a single elegant architectural element of the villa extending into the serene water. The mood is tranquil, exclusive, and utterly detached from commercial bustle, fitting a premium editorial spread." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4IB1qfD1-uFy1criasXNDKQh4xK_ZSLUehwa8z_eu9M8cVXoFitbeQzi20HqzQBnEaNJMN1UQdiRAgF7zQ9O-8x1BNPSP8NZMw7nZ1mgbjmNBJq4ObkN7azjRMLgFn2-iyY8imvVkKRqGfd1IU8K8pyhlqM_5dll8IQtLijDKcOxWPf4eGgwLoxnVLu5BgS6s1lawVPO-tm5Nf55u8Srx25AC1vaL041uPVQnGKRqDdE3_vshBUc"/>
+</div>
+</div>
+<div class="md:col-span-4 md:col-start-9 order-1 md:order-2 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-sky-blue mb-4">Chapter III</span>
+<h2 class="font-headline-lg text-headline-lg mb-stack-sm text-ink-black">
+                        The Indian Ocean Archive
+                    </h2>
+<p class="font-body-md text-body-md text-secondary mb-stack-md">
+                        Redefining the island escape. We curate atolls that offer genuine isolation, where the luxury is found in the undisturbed horizon and the meticulous, silent service.
+                    </p>
+<a class="inline-flex items-center font-label-caps text-label-caps text-ink-black hover:text-sky-blue transition-colors group" href="#">
+                        Explore the Itinerary
+                        <span class="material-symbols-outlined ml-2 transform group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+<!-- Consultation Fee & Mileage Section (Wall Grey Background) -->
+<section class="w-full bg-wall-grey py-section-gap">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-section-gap">
+<!-- The "1% Consultation" Table -->
+<div>
+<h3 class="font-headline-md text-headline-md text-ink-black mb-stack-sm">
+                        The 1% Design Fee
+                    </h3>
+<p class="font-body-md text-body-md text-secondary mb-stack-md max-w-md">
+                        Our fee structure is transparent and intentionally simple, reflecting the expertise and time invested in crafting your bespoke narrative.
+                    </p>
+<div class="border-t border-b border-mist-blue py-2">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-mist-blue">
+<th class="font-label-caps text-label-caps text-secondary py-4 w-1/3">Service</th>
+<th class="font-label-caps text-label-caps text-secondary py-4 w-2/3">Details</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-mist-blue/50">
+<td class="font-body-sm text-body-sm text-ink-black py-4 align-top">Initial Consultation</td>
+<td class="font-body-sm text-body-sm text-secondary py-4">A 60-minute dialogue to understand your travel philosophy. Complimentary.</td>
+</tr>
+<tr class="border-b border-mist-blue/50">
+<td class="font-body-sm text-body-sm text-ink-black py-4 align-top">Design Retainer</td>
+<td class="font-body-sm text-body-sm text-secondary py-4">Commences upon agreement to proceed. Fully credited towards the final 1% fee.</td>
+</tr>
+<tr>
+<td class="font-body-sm text-body-sm text-ink-black py-4 align-top">The 1% Fee</td>
+<td class="font-body-sm text-body-sm text-secondary py-4">Calculated as 1% of the total curated travel cost, covering all itinerary design, bookings, and concierge support.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Mileage Service -->
+<div class="flex flex-col justify-center">
+<h3 class="font-headline-md text-headline-md text-ink-black mb-stack-sm">
+                        Managing Your Miles
+                    </h3>
+<p class="font-body-md text-body-md text-secondary mb-stack-md">
+                        We understand the value of accumulated miles. As a gesture of appreciation for our ongoing relationship, we offer complimentary award flight booking assistance for our retained clients.
+                    </p>
+<div class="bg-paper-white p-stack-md letterpress-inner rounded-sm border border-mist-blue/50">
+<span class="material-symbols-outlined text-sky-blue text-4xl mb-4 block" style="font-variation-settings: 'FILL' 1;">flight_takeoff</span>
+<p class="font-body-sm text-body-sm text-ink-black">
+                            "Travel is a collection of moments. We ensure the journey there is as seamless as the destination itself, maximizing the value of your loyalty."
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-wall-grey dark:bg-surface-container-lowest full-width w-full px-gutter py-section-gap">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between gap-stack-md">
+<div>
+<a class="font-headline-sm text-headline-sm text-ink-black dark:text-paper-white block mb-2 letterpress-text" href="#">
+                    Gureum-han-jang
+                </a>
+<p class="font-body-sm text-body-sm text-secondary dark:text-secondary-fixed-dim max-w-sm">
+                    © 2024 Travel Design Studio Gureum-han-jang. Crafted for the intentional traveler.
+                </p>
+</div>
+<div class="flex flex-wrap gap-x-8 gap-y-4">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:underline decoration-mist-blue underline-offset-4 transition-all duration-200" href="#">Expertise</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:underline decoration-mist-blue underline-offset-4 transition-all duration-200" href="#">Journal</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:underline decoration-mist-blue underline-offset-4 transition-all duration-200" href="#">Contact</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:underline decoration-mist-blue underline-offset-4 transition-all duration-200" href="#">Privacy</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple script for nav background blur on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('global-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>

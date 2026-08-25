@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>여행설계실 구름한장</title>
+<meta name="description" content="여행 상품을 팔지 않는 여행사. 가고 싶은 곳만 골라 담아 그 사람만의 일정표를 설계합니다.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 64 44" aria-hidden="true">
+        <defs>
+          <clipPath id="cloud-clip">
+            <path d="M18 34h28a9 9 0 0 0 1-17.9A13 13 0 0 0 22.6 13 10 10 0 0 0 18 34Z"/>
+          </clipPath>
+        </defs>
+        <path d="M18 34h28a9 9 0 0 0 1-17.9A13 13 0 0 0 22.6 13 10 10 0 0 0 18 34Z" fill="#537898"/>
+        <path d="M4 30C18 16 46 34 60 14" fill="none" stroke="#537898" stroke-width="2" stroke-linecap="round"/>
+        <g clip-path="url(#cloud-clip)">
+          <path d="M4 30C18 16 46 34 60 14" fill="none" stroke="#FDF8F5" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <span class="wm">구름한장</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html#story">시작한 이유</a>
+      <a href="menu.html">메뉴판</a>
+      <a href="subscribe.html">소식받기</a>
+      <a class="btn-ghost" href="index.html#hours">상담 문의</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ══ 첫 화면 ══ -->
+<section class="hero" id="top">
+  <div class="hero-map" aria-hidden="true">
+    <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet">
+      <g class="grat">
+        <ellipse cx="600" cy="300" rx="520" ry="260"/>
+        <ellipse cx="600" cy="300" rx="390" ry="260"/>
+        <ellipse cx="600" cy="300" rx="255" ry="260"/>
+        <ellipse cx="600" cy="300" rx="120" ry="260"/>
+        <line x1="600" y1="40" x2="600" y2="560"/>
+        <line x1="80"  y1="300" x2="1120" y2="300"/>
+        <line x1="110" y1="220" x2="1090" y2="220"/>
+        <line x1="110" y1="380" x2="1090" y2="380"/>
+        <line x1="200" y1="145" x2="1000" y2="145"/>
+        <line x1="200" y1="455" x2="1000" y2="455"/>
+        <line x1="340" y1="80"  x2="860"  y2="80"/>
+        <line x1="340" y1="520" x2="860"  y2="520"/>
+      </g>
+      <path class="route" d="M300 392 C 420 250, 520 190, 648 214 S 830 300, 906 352"/>
+      <circle class="dot" cx="300" cy="392" r="5"/>
+      <circle class="dot" cx="648" cy="214" r="5"/>
+      <circle class="dot" cx="906" cy="352" r="5"/>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <h1 class="h-xl">우리는 여행 상품을<br>팔지 않습니다.</h1>
+    <p class="sub">
+      보고 싶은 장소, 먹고 싶은 것, 묵고 싶은 곳을 듣고
+      그 사람만의 일정표를 설계해 드립니다.
+    </p>
+    <a class="btn-text" href="#story">스튜디오로 들어가기 <span class="arw">↓</span></a>
+  </div>
+</section>
+
+<!-- ══ 사연 ══ -->
+<section id="story">
+  <div class="wrap story">
+    <figure class="pull">
+      <span class="mark" aria-hidden="true">“</span>
+      <p class="quote">뭐 이건 거…</p>
+      <figcaption class="who">사장의 기록 · 미국 서부에서</figcaption>
+    </figure>
+    <div class="text">
+      <span class="label">Why we started</span>
+      <h2 class="h-lg" style="margin:16px 0 24px">그 먼 곳까지 갔는데<br>사진만 남았습니다</h2>
+      <p>
+        버스로 네다섯 시간을 이동하고, 주요 지점에서 내려 사진을 찍고,
+        지정된 식당에서 밥을 먹고, 다시 버스에 오르는 여행이었습니다.
+      </p>
+      <p>
+        그랜드캐년에 갔으면서 헬기로 협곡을 내려다보지 못했습니다.
+        라스베이거스는 창밖으로 지나치기만 했습니다.
+        돈과 시간을 들여 그 먼 곳까지 갔는데, 하고 싶었던 것은 하나도 하지 못했습니다.
+      </p>
+      <p>
+        그 아쉬움을 없애려고 이 가게를 열었습니다.
+        그래서 <strong>여행 상품과 티켓을 팔지 않습니다.</strong>
+        정해진 일정을 만들어 두고 손님을 거기에 맞추지 않습니다.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 마일리지 ══ -->
+<section class="tier-dark mileage">
+  <div class="wrap">
+    <span class="label on-sky">Our key advantage</span>
+    <h2 class="h-lg">잊고 계신 마일리지로<br>항공권까지 잡아 드립니다</h2>
+    <p>
+      먼 거리 여행일수록 비행기가 여행의 절반입니다.
+      복잡한 마일리지 좌석은 저희가 대신 다룹니다.
+      가족 넷이 몰디브에 가신다면, 이 한 가지로 여행의 격이 달라집니다.
+    </p>
+    <a class="btn-ghost light" href="menu.html#fees">상담료와 대행 안내</a>
+  </div>
+</section>
+
+<!-- ══ 대표 여행 ══ -->
+<section class="tier">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="label">The blueprint</span>
+      <h2 class="h-lg">자주 찾으시는 세 곳</h2>
+      <p>원하시는 만큼만, 원하시는 곳만 담습니다. 나라를 통째로 팔지 않습니다.</p>
+    </div>
+
+    <div class="trips">
+      <article class="trip">
+        <span class="label ch">Chapter I</span>
+        <h3 class="h-md">이태리</h3>
+        <p>다 도는 대신, 원하는 조각만</p>
+        <ul>
+          <li><b>남부만</b> 도는 이태리</li>
+          <li><b>로마만</b> 깊게 보는 이태리</li>
+          <li><b>와이너리 투어</b> 중심의 이태리</li>
+        </ul>
+      </article>
+
+      <article class="trip">
+        <span class="label ch">Chapter II</span>
+        <h3 class="h-md">미국 서부</h3>
+        <p>그때 못 한 것을 하는 여행</p>
+        <ul>
+          <li><b>그랜드캐년</b>을 헬기로 돌아보기</li>
+          <li><b>라스베이거스</b>에서 하루 묵기</li>
+          <li>사진만 찍고 다시 타는 구간 없음</li>
+        </ul>
+      </article>
+
+      <article class="trip">
+        <span class="label ch">Chapter III</span>
+        <h3 class="h-md">몰디브</h3>
+        <p>고르는 일을 대신해 드립니다</p>
+        <ul>
+          <li>가족에게 맞는 <b>리조트</b> 고르기</li>
+          <li>섬으로 들어가는 <b>이동편</b> 설계</li>
+          <li>손님 <b>마일리지</b>로 항공권 예약</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 맺음 ══ -->
+<section class="closing">
+  <div class="wrap">
+    <h2 class="h-lg">다음 장은<br>어디로 하시겠습니까</h2>
+    <p>메뉴판에서 각 여행의 사연과 상담료 구조를 보실 수 있습니다.</p>
+    <a class="btn-text" href="menu.html">메뉴판 보기 <span class="arw">→</span></a>
+  </div>
+</section>
+
+<!-- ══ 발 ══ -->
+<footer id="hours">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="fname">여행설계실 구름한장</p>
+        <p>맑고 파란 하늘에 구름이 예쁜 날,<br>지도 앞 원목 테이블에서 기다리고 있겠습니다.</p>
+      </div>
+      <div>
+        <h4>영업시간</h4>
+        <ul class="hours">
+          <li><span>화 – 금</span><span>11:00 – 19:00</span></li>
+          <li><span>토</span><span>11:00 – 17:00</span></li>
+          <li class="off"><span>일 · 월</span><span>휴무</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>상담</h4>
+        <p>예약제로 운영합니다.<br>02-000-0000<br>hello@example.kr</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 여행설계실 구름한장</span>
+      <span>영업시간 · 연락처 · 상담 방식은 아직 확정 전입니다 [지어냄]</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
